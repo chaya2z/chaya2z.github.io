@@ -8,6 +8,8 @@ on:
 
 jobs:
   build:
+    # Branch protection on main requires the PR check named "build".
+    name: ${{ github.event_name == 'pull_request' && 'build' || 'manual-build' }}
     runs-on: ubuntu-latest
     permissions:
       pull-requests: write

@@ -8,6 +8,7 @@ on:
 
 jobs:
   build:
+    name: build-pages
     runs-on: ubuntu-slim
     outputs:
       skip-deploy: ${{ steps.check-hash.outputs.is-dirty == 'false' }}
