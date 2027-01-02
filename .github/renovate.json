@@ -3,7 +3,7 @@
   "extends": ["config:best-practices", "mergeConfidence:all-badges"],
   "reviewersFromCodeOwners": true,
   "minimumReleaseAge": "14 days",
-  "prCreation": "not-pending",
+  "prCreation": "immediate",
   "timezone": "Asia/Tokyo",
   "schedule": ["* 0-4 * * *"],
   "packageRules": [
